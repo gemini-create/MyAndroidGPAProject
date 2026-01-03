@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="green">#408942</color>
+    <color name="aquaWhite">#ededed</color>
+    <color name="transparentGreen">#B3267A3F</color>
+    <color name="gray">#89817f</color>
+    <color name="red">#ff0000</color>
+</resources>

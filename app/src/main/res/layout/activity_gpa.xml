@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mainScroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/reversegreen"
+    android:padding="14dp"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/gpaLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/calculateGpa"
+            android:textSize="26sp"
+            android:textColor="@color/aquaWhite"
+            android:textStyle="bold"
+            android:layout_marginVertical="40dp"
+            android:layout_gravity="center_horizontal" />
+
+        <!-- Input Container -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/cgpabox"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingHorizontal="8dp">
+
+                <!-- courses -->
+                <TextView
+                    android:id="@+id/courseColumn"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Course"
+                    android:padding="4dp"
+                    android:textSize="14sp"
+                    android:textStyle="bold"/>
+
+                <!--Marks-->
+                <TextView
+                    android:id="@+id/marksColumn"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Marks"
+                    android:padding="4dp"
+                    android:layout_marginStart="10dp"
+                    android:textSize="14sp"
+                    android:textStyle="bold"/>
+
+                <!--creditHours-->
+                <TextView
+                    android:id="@+id/hoursColumn"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Credit Hours"
+                    android:padding="4dp"
+                    android:layout_marginStart="10dp"
+                    android:textSize="14sp"
+                    android:textStyle="bold"/>
+
+                <!-- Add Button -->
+                <Button
+                    android:id="@id/addBtn"
+                    android:layout_width="60dp"
+                    android:layout_height="48dp"
+                    android:text="+"
+                    android:textSize="16sp"
+                    android:textColor="@color/aquaWhite"
+                    android:backgroundTint="@color/green"
+                    android:layout_marginStart="10dp"
+                    android:textStyle="bold"
+                    android:elevation="4dp"
+                    android:onClick="addNewRow"/>
+            </LinearLayout>
+
+            <!-- Divider -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/gray"
+                android:layout_marginVertical="3dp" />
+
+            <!-- Added Semesters List Placeholder -->
+            <LinearLayout
+                android:id="@+id/subjectList"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <EditText
+                    android:id="@+id/course"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:hint="Name"
+                    android:inputType="text"
+                    android:textSize="14sp"
+                    android:padding="8dp"
+                    android:background="@drawable/border"
+                    android:textColor="@color/transparentGreen"
+                    android:textStyle="bold" />
+
+                <EditText
+                    android:id="@+id/marksInput"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:hint="Marks"
+                    android:inputType="numberDecimal"
+                    android:textSize="14sp"
+                    android:padding="8dp"
+                    android:layout_marginStart="10dp"
+                    android:background="@drawable/border"
+                    android:textColor="@color/transparentGreen"
+                    android:textStyle="bold"/>
+
+                <EditText
+                    android:id="@+id/hoursInput"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:hint="credit hr"
+                    android:inputType="number"
+                    android:textSize="14sp"
+                    android:padding="8dp"
+                    android:layout_marginStart="10dp"
+                    android:background="@drawable/border"
+                    android:textColor="@color/transparentGreen"
+                    android:textStyle="bold"/>
+
+                <Button
+                    android:id="@id/removeBtn"
+                    android:layout_width="60dp"
+                    android:layout_height="48dp"
+                    android:text="x"
+                    android:textSize="16sp"
+                    android:textColor="@color/aquaWhite"
+                    android:backgroundTint="@color/red"
+                    android:layout_marginStart="10dp"
+                    android:textStyle="bold"
+                    android:elevation="4dp"
+                    android:onClick="removeBtn"/>
+            </LinearLayout>
+            </LinearLayout>
+            <!-- Calculate Button -->
+            <Button
+                android:id="@+id/calculateBtn"
+                android:layout_width="85dp"
+                android:layout_height="50dp"
+                android:text="Submit"
+                android:textSize="13sp"
+                android:textColor="@color/white"
+                android:backgroundTint="@color/green"
+                android:textStyle="bold"
+                android:padding="8dp"
+                android:elevation="4dp"
+                android:layout_gravity="center_horizontal"
+                android:onClick = "calculateGpa"/>
+
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

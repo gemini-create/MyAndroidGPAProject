@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/signup"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/aquaWhite"
+    android:gravity="center">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="200dp">
+
+        <View
+            android:id="@+id/top_background_shape"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/greenwallpaper" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sign Up"
+            android:textSize="40sp"
+            android:padding="16dp"
+            android:textColor="@color/aquaWhite"
+            android:textStyle="bold"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+
+    <!-- Login form -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="20dp"
+        android:layout_marginTop="40dp">
+
+        <EditText
+            android:id="@+id/username"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:hint="Username"
+            android:inputType="textPersonName"
+            android:textColor="@color/transparentGreen"
+            android:textColorHint="@color/gray"
+            android:textSize="14sp"
+            android:padding="10dp"
+            android:drawableEnd="@drawable/user"
+            android:backgroundTint="@color/transparentGreen" />
+
+        <EditText
+            android:id="@+id/email"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:hint="Email"
+            android:inputType="textEmailAddress"
+            android:textColor="@color/transparentGreen"
+            android:textColorHint="@color/gray"
+            android:textSize="14sp"
+            android:padding="10dp"
+            android:drawableEnd="@drawable/email"
+            android:backgroundTint="@color/transparentGreen" />
+
+        <EditText
+            android:id="@+id/password"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:hint="Password"
+            android:inputType="textPassword"
+            android:textColor="@color/transparentGreen"
+            android:textColorHint="@color/gray"
+            android:textSize="14sp"
+            android:padding="10dp"
+            android:layout_marginTop="12dp"
+            android:drawableEnd="@drawable/key"
+            android:backgroundTint="@color/transparentGreen" />
+
+        <EditText
+            android:id="@+id/confirmpassword"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:hint="Confirm Password"
+            android:inputType="textPassword"
+            android:textColor="@color/transparentGreen"
+            android:textColorHint="@color/gray"
+            android:textSize="14sp"
+            android:padding="10dp"
+            android:layout_marginTop="12dp"
+            android:drawableEnd="@drawable/lock"
+            android:backgroundTint="@color/transparentGreen" />
+
+
+            <com.google.android.material.checkbox.MaterialCheckBox
+                android:id="@id/showPassword"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Show Passwords"
+                android:textColor="@color/transparentGreen"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:buttonTint="@color/transparentGreen"
+                android:layout_gravity="left"
+                android:layout_marginLeft="28dp"/>
+
+
+            <Button
+                android:id="@+id/signupBtn"
+                android:layout_width="300dp"
+                android:layout_height="wrap_content"
+                android:text="SignUp"
+                android:textSize="16sp"
+                android:textColor="@color/aquaWhite"
+                android:textStyle="bold"
+                android:backgroundTint="@color/transparentGreen"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="35dp">
+
+        <View
+            android:layout_width="300dp"
+            android:layout_height="1dp"
+            android:background="@color/green"
+            android:layout_marginBottom="12dp" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Already have an account?"
+                android:textColor="@color/gray"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/loginLink"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/loginlink"
+                android:textColor="@color/transparentGreen"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackgroundBorderless"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

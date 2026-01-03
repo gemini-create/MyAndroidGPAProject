@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/reversegreen"
+    android:padding="14dp"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/cgpaLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/calculateCgpa"
+            android:textSize="26sp"
+            android:textColor="@color/aquaWhite"
+            android:textStyle="bold"
+            android:layout_marginVertical="40dp"
+            android:layout_gravity="center_horizontal" />
+
+        <!-- Input Container -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/cgpabox"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingHorizontal="8dp">
+
+                <!-- Semester -->
+                <TextView
+                    android:id="@+id/semesterColumn"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Semester"
+                    android:padding="8dp"
+                    android:textSize="14sp"
+                    android:textStyle="bold"/>
+
+                <!-- GPA -->
+                <TextView
+                    android:id="@+id/gpaColumn"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="GPA"
+                    android:padding="8dp"
+                    android:layout_marginStart="10dp"
+                    android:textSize="14sp"
+                    android:textStyle="bold"/>
+
+                <!-- Add Button -->
+                <Button
+                    android:id="@+id/addBtn"
+                    android:layout_width="60dp"
+                    android:layout_height="48dp"
+                    android:text="+"
+                    android:textSize="16sp"
+                    android:textColor="@color/aquaWhite"
+                    android:backgroundTint="@color/green"
+                    android:layout_marginStart="10dp"
+                    android:textStyle="bold"
+                    android:elevation="4dp"
+                    android:onClick="addNewRow"/>
+            </LinearLayout>
+
+            <!-- Divider -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/gray"
+                android:layout_marginVertical="2dp" />
+
+            <!-- Added Semesters List Placeholder -->
+            <LinearLayout
+                android:id="@+id/semesterList"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:padding="8dp">
+
+                <EditText
+                    android:id="@+id/semesterInput"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:hint="1"
+                    android:inputType="number"
+                    android:textSize="14sp"
+                    android:padding="8dp"
+                    android:background="@drawable/border"
+                    android:textColor="@color/transparentGreen"
+                    android:textStyle="bold" />
+
+                <EditText
+                    android:id="@+id/gpaInput"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:hint="4.00"
+                    android:inputType="numberDecimal"
+                    android:textSize="14sp"
+                    android:padding="8dp"
+                    android:layout_marginStart="10dp"
+                    android:background="@drawable/border"
+                    android:textColor="@color/transparentGreen"
+                    android:textStyle="bold"/>
+
+                <Button
+                    android:id="@+id/removeBtn"
+                    android:layout_width="60dp"
+                    android:layout_height="48dp"
+                    android:text="x"
+                    android:textSize="16sp"
+                    android:textColor="@color/aquaWhite"
+                    android:backgroundTint="@color/red"
+                    android:layout_marginStart="10dp"
+                    android:textStyle="bold"
+                    android:elevation="4dp"
+                    android:onClick="removeBtn"/>
+            </LinearLayout>
+            </LinearLayout>
+            <!-- Calculate Button -->
+            <Button
+                android:id="@+id/calculateBtn"
+                android:layout_width="85dp"
+                android:layout_height="50dp"
+                android:text="Submit"
+                android:textSize="13sp"
+                android:textColor="@color/white"
+                android:backgroundTint="@color/green"
+                android:textStyle="bold"
+                android:padding="8dp"
+                android:elevation="4dp"
+                android:layout_gravity="center_horizontal"
+                android:onClick = "calculateCgpa"/>
+       </LinearLayout>
+    </LinearLayout>
+</ScrollView>

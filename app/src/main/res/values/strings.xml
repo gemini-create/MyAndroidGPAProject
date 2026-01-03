@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Arid GradePoint</string>
+    <string name="gpa">GPA</string>
+    <string name="cgpa">CGPA</string>
+    <string name="cardLabel">Calculate</string>
+    <string name="cgpaIcon">graduateCgpaIcon</string>
+    <string name="gpaIcon">analyticsGpaIcon</string>
+    <string name="signuplink"><u>Sign Up</u></string>
+    <string name="loginlink"><u>Login</u></string>
+    <string name="calculateCgpa">Calculate CGPA</string>
+    <string name="calculateGpa">Calculate GPA</string>
+    <string name="logout"><u>Logout</u></string>
+</resources>

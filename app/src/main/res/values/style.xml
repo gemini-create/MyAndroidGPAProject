@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ToolbarMenu" parent="TextAppearance.Widget.AppCompat.Toolbar.Title">
+        <item name="android:textSize">16sp</item>   <!-- Change title size -->
+        <item name="android:backgroundTint">@color/aquaWhite</item>
+        <item name="android:textColor">@color/transparentGreen</item>
+    </style>
+
+    <style name="LogoutTheme" parent="ThemeOverlay.AppCompat.Light">
+        <item name="android:itemTextAppearance">@style/ToolbarMenu</item>
+    </style>
+</resources>
